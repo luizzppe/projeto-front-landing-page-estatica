@@ -119,7 +119,23 @@ export default function Home() {
         </section>
 
         <section className="section process-section" id="process">
-          <div className="process-visual"><img src="/manus-storage/more-more-crew-detail_584feee4.png" alt="Abstract connected journey from discovery to contact" /><div className="visual-caption"><span>THE PATH TO YES</span><span>01 — 03</span></div></div>
+          <div className="process-visual">
+            <svg viewBox="0 0 640 480" role="img" aria-label="Abstract connected journey from discovery to contact">
+              <rect width="640" height="480" fill="#f5f7f8" />
+              <circle cx="315" cy="245" r="86" fill="none" stroke="#71839a" strokeOpacity="0.22" />
+              <path d="M20 24 h16 M28 16 v16" stroke="#71839a" strokeWidth="1.4" />
+              <path d="M604 448 h16 M612 440 v16" stroke="#c7a46a" strokeWidth="1.4" />
+              <line x1="72" y1="382" x2="562" y2="108" stroke="#c7a46a" strokeWidth="1.5" strokeDasharray="2 10" />
+              <circle cx="72" cy="382" r="9" fill="#10253f" />
+              <circle cx="317" cy="245" r="9" fill="#10253f" />
+              <circle cx="562" cy="108" r="11" fill="#c7a46a" />
+              <text x="72" y="420" fontFamily="DM Sans, sans-serif" fontSize="12" fontWeight="700" fill="#71839a" textAnchor="middle">01</text>
+              <text x="317" y="283" fontFamily="DM Sans, sans-serif" fontSize="12" fontWeight="700" fill="#71839a" textAnchor="middle">02</text>
+              <text x="562" y="76" fontFamily="DM Sans, sans-serif" fontSize="12" fontWeight="700" fill="#71839a" textAnchor="middle">03</text>
+              <text x="30" y="450" fontFamily="Manrope, sans-serif" fontSize="10" fontWeight="700" letterSpacing="2" fill="#9ba9b5">DISCOVERY — SIGNAL — CONTACT</text>
+            </svg>
+            <div className="visual-caption"><span>THE PATH TO YES</span><span>01 — 03</span></div>
+          </div>
           <div className="process-copy"><p className="section-index">03 / How it works</p><h2>Good work,<br />without the runaround.</h2><p className="lead-copy">You bring the business. We bring the clarity. A short, collaborative process gets you from “we should update our site” to “send them the link” without the agency fog.</p><div className="process-steps"><div><b>01</b><span><strong>Tell us the essentials</strong><small>A quick brief about your business, your people, and what should happen next.</small></span></div><div><b>02</b><span><strong>We make the signal</strong><small>We shape the content, design the direction, and build a focused first version.</small></span></div><div><b>03</b><span><strong>You go live with confidence</strong><small>Review, refine, and launch a site you’ll actually want to send people to.</small></span></div></div></div>
         </section>
 
